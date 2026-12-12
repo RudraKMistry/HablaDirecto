@@ -5,6 +5,9 @@ const PRECACHE_ASSETS = [
   '/',
   '/index.html',
   '/favicon.svg',
+  '/logo-192.png',
+  '/logo-512.png',
+  '/apple-touch-icon.png',
   '/icons.svg',
   '/manifest.webmanifest'
 ];

@@ -5,7 +5,7 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/((?!assets/|audio/|scenes/|favicon\\.svg|icons\\.svg|manifest\\.webmanifest|sw\\.js|estate-bg\\.jpg).*)",
+      "source": "/((?!assets/|audio/|scenes/|favicon\\.svg|logo-192\\.png|logo-512\\.png|apple-touch-icon\\.png|icons\\.svg|manifest\\.webmanifest|sw\\.js|estate-bg\\.jpg).*)",
       "destination": "/index.html"
     }
   ],

@@ -320,6 +320,10 @@ The 7 Enterprise-Grade Engineering Playbook files have been generated in the pro
   - `npm test`: 9/9 passed.
   - `npm run lint`: 0 warnings, 0 errors across 44 files.
   - `npm run build`: Clean production build (`dist/` = 513 files, 88.2 MB).
+- **Brand Identity Update**:
+  - Replaced default Vite `public/favicon.svg` with bespoke obsidian-and-champagne-gold **HablaDirecto** monogram (`H` pillars + Spanish tilde wave + aperture ring + acoustic pulse spark).
+  - Generated supersampled PNG icons (`public/apple-touch-icon.png`, `public/logo-192.png`, `public/logo-512.png`), wired Open Graph/Twitter/PWA tags in `index.html`, `public/manifest.webmanifest`, `public/sw.js`, and `vercel.json`.
+  - Created `src/components/common/BrandLogo.jsx` and integrated it into `Header.jsx`, `CollapsedTopBar.jsx`, `ApertureBootCurtain.jsx`, `HelpGuideModal.jsx`, and `SettingsModal.jsx`.
 
 
 

@@ -1,4 +1,5 @@
 import React from 'react';
+import BrandLogo from './BrandLogo';
 
 export default function Header({ 
   settings, 
@@ -37,7 +38,10 @@ export default function Header({
   return (
     <header className="app-header">
       <div className="header-brand-wrap">
-        <div className="brand-logo-text">HABLADIRECTO</div>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+          <BrandLogo size={28} />
+          <div className="brand-logo-text">HABLADIRECTO</div>
+        </div>
         <div className="brand-subtitle">Spanish Acquisition Engine · Culpables Edition</div>
       </div>
 

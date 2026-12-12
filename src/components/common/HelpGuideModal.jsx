@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import BrandLogo from './BrandLogo';
 import './helpGuide.css';
 
 export default function HelpGuideModal({ isOpen, onClose, initialSection = 'overview' }) {
@@ -21,7 +22,10 @@ export default function HelpGuideModal({ isOpen, onClose, initialSection = 'over
         {/* Header */}
         <div className="help-modal-header">
           <div className="help-modal-title-group">
-            <span className="help-eyebrow">COMPREHENSIVE USER MANUAL & PEDAGOGICAL COMPANION</span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '4px' }}>
+              <BrandLogo size={26} />
+              <span className="help-eyebrow" style={{ marginBottom: 0 }}>COMPREHENSIVE USER MANUAL & PEDAGOGICAL COMPANION</span>
+            </div>
             <h2 className="help-title">HablaDirecto Complete Architecture Guide</h2>
             <p className="help-subtitle">
               Master Spanish through high-engagement YA fiction (<em>Culpa Mía</em>) across 4 structured, interconnected learning stages.

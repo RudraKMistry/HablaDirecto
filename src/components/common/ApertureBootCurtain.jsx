@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import BrandLogo from './BrandLogo';
 
 export default function ApertureBootCurtain({ isVisible, onBootComplete }) {
   const [counter, setCounter] = useState(0);
@@ -52,7 +53,10 @@ export default function ApertureBootCurtain({ isVisible, onBootComplete }) {
           {counter < 10 ? `0${counter}` : counter}
         </span>
       </div>
-      <span className="aperture-label">HABLADIRECTO // LEISTER ESTATE</span>
+      <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '4px' }}>
+        <BrandLogo size={28} />
+        <span className="aperture-label" style={{ marginBottom: 0 }}>HABLADIRECTO // LEISTER ESTATE</span>
+      </div>
       <span className="aperture-subline">Calibrating Continuity Architecture (220ms Deceleration)</span>
     </div>
   );

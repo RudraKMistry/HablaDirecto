@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import BrandLogo from './BrandLogo';
 import { exportUserData, importUserData } from '../../services/storageService';
 import { playAudioFile, stopSpeech } from '../../services/speechService';
 import {
@@ -257,7 +258,8 @@ export default function SettingsModal({
     <div className="modal-backdrop" onClick={handleClose} role="dialog" aria-modal="true">
       <div className="modal-card" onClick={(e) => e.stopPropagation()}>
         <div className="modal-header">
-          <div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+            <BrandLogo size={24} />
             <h3>HablaDirecto System Settings</h3>
           </div>
           <button className="modal-close-btn" onClick={handleClose} aria-label="Close Settings">✕</button>

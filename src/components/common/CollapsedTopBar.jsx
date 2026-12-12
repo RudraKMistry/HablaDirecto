@@ -1,4 +1,5 @@
 import React from 'react';
+import BrandLogo from './BrandLogo';
 
 export default function CollapsedTopBar({
   activeTab,
@@ -43,7 +44,10 @@ export default function CollapsedTopBar({
         style={{ cursor: 'pointer' }} 
         title="Clic para expandir encabezado y navegación / Click to expand menu"
       >
-        <span className="collapsed-brand-logo">HABLADIRECTO</span>
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '7px' }}>
+          <BrandLogo size={20} />
+          <span className="collapsed-brand-logo">HABLADIRECTO</span>
+        </span>
         <span className="collapsed-tab-pill" style={{ borderColor: currentTabInfo.color }}>
           <span className="collapsed-tab-dot" style={{ background: currentTabInfo.color }} />
           <strong>{currentTabInfo.code}</strong> {currentTabInfo.title}
