@@ -1,0 +1,28 @@
+{
+  "name": "HablaDirecto · Culpables Edition",
+  "short_name": "HablaDirecto",
+  "description": "Motor de Adquisición de Español A1-B1 con Inmersión Narrativa en Culpa Mía de Mercedes Ron",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090B0E",
+  "theme_color": "#090B0E",
+  "categories": ["education", "books", "productivity"],
+  "lang": "es",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

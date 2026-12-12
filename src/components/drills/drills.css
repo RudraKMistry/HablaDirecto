@@ -1,0 +1,498 @@
+/* ==========================================================================
+   HABLADIRECTO — ACTIVE CLOZE DRILL RUNNER STYLES
+   The Leister Estate Theme · High-tension YA Novel Acquisition Drills
+   ========================================================================== */
+
+.cloze-drill-root {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Unit Selector Strip */
+.unit-selector-strip {
+  background: rgba(12, 14, 20, 0.85);
+  border: 1px solid var(--color-border-hairline);
+  padding: 16px 20px;
+  border-radius: 6px;
+}
+
+.unit-strip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.unit-strip-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-gold-champagne);
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+
+.unit-strip-stat {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-text-dim);
+}
+
+.unit-pills-scroll {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+@media (max-width: 1200px) {
+  .unit-pills-scroll {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .unit-pills-scroll {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.unit-pill-card {
+  background: rgba(17, 20, 27, 0.75);
+  border: 1px solid var(--color-border-hairline);
+  padding: 12px 14px;
+  border-radius: 4px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.unit-pill-card:hover {
+  background: rgba(26, 31, 42, 0.9);
+  border-color: rgba(212, 175, 55, 0.35);
+  transform: translateY(-1px);
+}
+
+.unit-pill-card.active {
+  background: rgba(22, 26, 36, 0.95);
+  border-color: var(--color-gold-champagne);
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.2);
+}
+
+.unit-pill-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.unit-pill-code {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-gold-champagne);
+}
+
+.unit-pill-lvl {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: #93C5FD;
+  background: rgba(59, 130, 246, 0.15);
+  padding: 1px 5px;
+  border-radius: 2px;
+}
+
+.unit-pill-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-text-ivory);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.unit-pill-progress {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.pill-progress-bar {
+  height: 100%;
+  background: var(--color-gold-champagne);
+  transition: width 0.3s;
+}
+
+/* Main Practice Estate Card */
+.arch-estate-drill-card {
+  position: relative;
+  border: 1px solid var(--color-border-gold);
+  border-radius: 8px;
+  box-shadow: 0 35px 100px rgba(0, 0, 0, 0.95);
+  padding: 56px 48px;
+  background: rgba(9, 11, 14, 0.5);
+}
+
+.drill-card-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(7, 8, 10, 0.72);
+  padding: 12px 24px;
+  border-radius: 4px;
+  margin-bottom: 40px;
+}
+
+.drill-chapter-badge {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  letter-spacing: 0.05em;
+  color: var(--color-gold-bright);
+  font-style: italic;
+}
+
+.drill-topline-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.exercise-step-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-text-dim);
+}
+
+.drill-srs-badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #E2E8F0;
+  letter-spacing: 0.08em;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 4px 10px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.drill-inner-stage {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+  background: var(--color-surface-card);
+  padding: 44px 36px;
+  border-radius: 6px;
+  border: 1px solid var(--color-border-gold);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+}
+
+.drill-speaker-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-gold-bright);
+  margin-bottom: 24px;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.9);
+}
+
+.drill-monumental-quote {
+  font-family: var(--font-serif);
+  font-size: 48px;
+  line-height: 1.3;
+  color: #FFFFFF;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.9), 0 1px 4px rgba(0, 0, 0, 1);
+  letter-spacing: -0.01em;
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+.drill-cloze-blank {
+  border-bottom: 2px solid var(--color-gold-bright);
+  display: inline-flex;
+  align-items: baseline;
+  position: relative;
+  padding: 0 2px;
+  margin: 0 4px;
+  text-shadow: 0 0 20px rgba(232, 195, 78, 0.4);
+  transition: border-color calc(0.18s * var(--anim-speed)) var(--ease-apple);
+}
+
+.drill-cloze-blank.settled-blank {
+  border-bottom-color: transparent !important;
+}
+
+.drill-cloze-input {
+  font-family: var(--font-serif);
+  font-size: 46px;
+  color: var(--color-gold-bright);
+  background: transparent;
+  border: none;
+  min-width: 90px;
+  max-width: 280px;
+  text-align: center;
+  outline: none;
+  padding: 0 4px;
+  transition: border-color calc(0.18s * var(--anim-speed)) ease,
+              color calc(0.18s * var(--anim-speed)) ease;
+}
+
+.drill-cloze-input:focus {
+  color: #FFF;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.9);
+}
+
+.drill-cloze-input.is-invalid {
+  color: var(--color-error-crimson) !important;
+  animation: shakeCloze calc(0.32s * var(--anim-speed)) ease;
+}
+
+@keyframes shakeCloze {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-5px); }
+  40%, 80% { transform: translateX(5px); }
+}
+
+.settled-literary-word {
+  font-family: var(--font-serif);
+  font-size: 46px;
+  font-weight: 700;
+  color: var(--color-gold-bright);
+  padding: 0 2px;
+  display: inline;
+  cursor: pointer;
+  animation: settleFadeIn calc(0.2s * var(--anim-speed)) var(--ease-apple) forwards;
+}
+
+.settled-literary-word:hover {
+  text-decoration: underline dotted var(--color-gold-champagne);
+}
+
+@keyframes settleFadeIn {
+  from { opacity: 0.4; transform: translateY(-2px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.golden-accent-glide {
+  display: inline-block;
+  color: #FBBF24;
+  font-weight: 800;
+  animation: glideTilde calc(0.25s * var(--anim-speed)) var(--ease-apple) forwards;
+}
+
+@keyframes glideTilde {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.drill-cloze-input.success {
+  color: #34D399;
+}
+.drill-cloze-input.warning {
+  color: var(--color-gold-bright);
+}
+.drill-cloze-input.error {
+  color: var(--color-error-crimson);
+}
+
+.drill-translation-text {
+  font-size: 17px;
+  color: #E2E8F0;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.95);
+  font-style: italic;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+.drill-keypad-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.drill-diacritic-chip {
+  background: #11141B;
+  border: 1px solid #232936;
+  color: #D8DFEB;
+  font-family: var(--font-mono);
+  padding: 8px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.15s;
+}
+
+.drill-diacritic-chip:hover {
+  background: var(--color-gold-champagne);
+  color: var(--color-canvas-obsidian);
+  border-color: var(--color-gold-champagne);
+  transform: translateY(-2px);
+}
+
+.drill-actions-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.btn-drill-verify {
+  background: var(--color-gold-champagne);
+  color: var(--color-canvas-obsidian);
+  border: none;
+  padding: 14px 34px;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: all 0.2s;
+}
+
+.btn-drill-verify:hover {
+  background: var(--color-gold-bright);
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
+
+.btn-drill-audio {
+  background: #11141B;
+  border: 1px solid #232936;
+  color: var(--color-text-ivory);
+  padding: 14px 24px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.btn-drill-audio:hover {
+  border-color: var(--color-gold-champagne);
+}
+
+.btn-dialect-flip {
+  background: rgba(17, 20, 27, 0.8);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  color: var(--color-gold-champagne);
+  padding: 14px 18px;
+  font-size: 12px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.btn-dialect-flip:hover {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: var(--color-gold-champagne);
+  color: #FFF;
+}
+
+.drill-feedback-banner {
+  margin-top: 24px;
+  padding: 16px 20px;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.drill-feedback-banner.success {
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid var(--color-success-emerald);
+}
+.drill-feedback-banner.warning {
+  background: rgba(234, 179, 8, 0.12);
+  border: 1px solid var(--color-gold-bright);
+}
+.drill-feedback-banner.error {
+  background: rgba(224, 83, 56, 0.12);
+  border: 1px solid var(--color-error-crimson);
+}
+
+.feedback-banner-title {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.drill-feedback-banner.success .feedback-banner-title { color: #A7F3D0; }
+.drill-feedback-banner.warning .feedback-banner-title { color: var(--color-gold-bright); }
+.drill-feedback-banner.error .feedback-banner-title { color: #FECACA; }
+
+.feedback-banner-body {
+  font-size: 13px;
+  color: #F7F5F0;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .unit-selector-strip {
+    padding: 12px;
+  }
+  .unit-strip-header,
+  .drill-card-topline,
+  .drill-topline-right {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .arch-estate-drill-card {
+    padding: 18px 12px;
+  }
+  .drill-card-topline {
+    padding: 10px 12px;
+    margin-bottom: 18px;
+  }
+  .drill-inner-stage {
+    padding: 20px 12px;
+  }
+  .drill-monumental-quote {
+    font-size: clamp(1.5rem, 6.2vw, 2.2rem);
+  }
+  .drill-cloze-input,
+  .settled-literary-word {
+    font-size: clamp(1.4rem, 6vw, 2.1rem);
+  }
+  .drill-keypad-row {
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 18px;
+  }
+  .drill-diacritic-chip {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+  }
+  .drill-actions-row {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn-drill-verify,
+  .btn-drill-audio,
+  .btn-dialect-flip {
+    width: 100%;
+    min-height: 44px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .unit-pills-scroll {
+    grid-template-columns: 1fr;
+  }
+  .unit-pill-card {
+    min-height: 44px;
+  }
+}
